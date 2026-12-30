@@ -7,7 +7,7 @@ Riemann zeta sıfırlarıyla asal kuvvetlerinin nasıl yakalandığını göster
 İndirme için internet gerekir; araç indirildikten sonra internetsiz çalışır. Kurulum gerekmez.
 
 1. Bu sayfadaki dosya listesinden `riemann_etkilesimli.html` dosyasına tıklayın.
-2. Sağ üstteki **Download raw file** (aşağı ok) düğmesine basın.
+2. Sağ üstteki **Download raw file** düğmesine basın.
 3. Bilgisayarınızın **İndirilenler** klasörünü açın.
 4. Dosyaya çift tıklayın. Araç, Chrome, Edge, Firefox veya Safari gibi bir tarayıcıda açılır.
 
